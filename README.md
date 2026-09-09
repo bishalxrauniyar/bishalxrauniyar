@@ -147,15 +147,7 @@ const bishal = {
 <!-- GITHUB STATISTICS -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════ -->
 
-<div align="center">
 
-## 📊 GitHub Analytics
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bishalxrauniyar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bishalxrauniyar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" />
-
-
-</div>
 
 <br/>
 
