@@ -49,25 +49,25 @@
 ```javascript
 const bishal = {
   location: "🏔️ Nepal",
-  role: "Full-Stack Developer",
+  role: "Full-Stack WordPress & PHP Developer",
   
   code: [
-    "PHP", "JavaScript",
-    "HTML5", "CSS3", "SQL"
+    "PHP", "JavaScript", "React",
+    "HTML5", "CSS3", "MySQL"
   ],
   
   expertise: {
     cms: ["WordPress", "Plugin Dev"],
-    frontend: ["jQuery", "AJAX", "Bootstrap"],
-    backend: ["PHP", "MySQL"],
-    tools: ["Git", "VS Code", "phpMyAdmin"]
+    frontend: ["React", "Gutenberg", "jQuery", "AJAX"],
+    backend: ["PHP OOP", "MySQL", "REST APIs"],
+    tools: ["Git", "GitHub", "Postman"]
   },
   
   currentFocus: [
     "WordPress Plugin Architecture",
-    "3D Web Applications",
-    "Database Optimization",
-    "Information Security"
+    "WordPress Product Engineering",
+    "React & Gutenberg Development",
+    "API Integrations & Automation"
   ],
   
   philosophy: "Debug with ☕, Solve with 💻"
@@ -80,22 +80,22 @@ const bishal = {
 <br/>
 
 🔭 **Current Projects**
-- Building advanced WordPress plugins
-- Exploring 3D web experiences
-- Mastering AJAX & jQuery
+- Developing MetaMint Helpdesk and its add-on ecosystem
+- Building custom WordPress plugins and backend features
+- Working with React, Gutenberg, REST APIs, and WooCommerce
 
 📚 **Learning Journey**
-- Advanced Database Optimization
-- Information Security
-- Operational Research
+- PHP OOP and maintainable plugin architecture
+- React-based WordPress interfaces
+- API integrations, automation, and product engineering
 
 💡 **Interests**
-- Open Source Contribution
-- Clean Code Architecture
-- Performance Optimization
+- WordPress product development
+- Secure integrations and access control
+- Debugging, QA, and performance-minded implementation
 
 📫 **Reach Me**
-- 📧 bishal.rauniyar@gmail.com
+- 📧 bishalrauniyar@gmail.com
 - 💼 Open for collaborations!
 
 </td>
@@ -167,25 +167,25 @@ const bishal = {
 
 <div align="center">
 
-### 📧 WP Email to Post Plugin
+### 🎫 MetaMint Helpdesk
 
 <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge&logo=statuspage&logoColor=white" />
 
 </div>
 
-**Intelligent email-to-content automation for WordPress**
+**A WordPress support and ticketing platform with a customer-facing portal and SPA-style administration dashboard.**
 
 🎯 **Key Features:**
-- ✉️ IMAP/POP3 email fetching
-- 🔄 Automated post creation
-- 🎨 Custom post type support
-- 📎 Smart attachment handling
-- 🔍 Advanced filtering system
+- 🎫 Ticket management, assignment, statuses, and internal notes
+- ✉️ IMAP email-to-ticket ingestion and reply threading
+- 🔌 REST APIs, SSE streaming, and configurable SMTP
+- 🤖 AI chatbot, AI-assisted replies, and lead reporting
+- 🔐 Custom roles, capabilities, and secure ticket access
 
 **Tech Stack:**
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![IMAP](https://img.shields.io/badge/IMAP-FF6B6B?style=flat-square&logo=gmail&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
 <br/>
 
@@ -193,18 +193,18 @@ const bishal = {
 
 <br/>
 
-### 📅 Booking Elementor Widget
+### 🧩 MetaMint Helpdesk Add-on & Licensing
 
 <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge&logo=statuspage&logoColor=white" />
 
-**AJAX-powered booking system with real-time updates**
+**Add-on architecture and developer workflows supporting the MetaMint Helpdesk product.**
 
 🎯 **Key Features:**
-- 📆 Dynamic date picker
-- 📦 Package management
-- ⚡ Real-time availability
-- 💳 Payment gateway ready
-- 📱 Fully responsive
+- 🧩 Add-on initialization and integration modules
+- 🔑 REST-based license activation and validation
+- 🔄 Plugin update delivery and license workflows
+- 🔌 Zapier app integration
+- 📚 Implementation-aligned documentation
 
 **Tech Stack:**
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -216,20 +216,19 @@ const bishal = {
 
 <div align="center">
 
-### 🛒 Custom Car Theme
+### 📅 Travel Booking Elementor Widget
 
 <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge&logo=statuspage&logoColor=white" />
 
 </div>
 
-**Premium WooCommerce theme for automotive listings**
+**Dynamic booking widget built for Local Vietnam with AJAX-powered booking-option updates.**
 
 🎯 **Key Features:**
-- 🚗 Advanced car search
-- ⚖️ Vehicle comparison tool
-- 💰 Dynamic pricing engine
-- 📊 Detailed specifications
-- 📱 Mobile-first design
+- 📆 Flatpickr date-picker integration
+- 👥 Traveler inputs and management
+- ⚡ AJAX-based booking-option updates
+- 🧩 Elementor widget integration
 
 **Tech Stack:**
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
@@ -242,18 +241,17 @@ const bishal = {
 
 <br/>
 
-### 🔔 WP Notification Bar
+### 🔔 WordPress Notification Bar Plugin
 
 <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge&logo=statuspage&logoColor=white" />
 
-**Customizable notification system for WordPress**
+**Configurable notification bar with editable messages, colors, CTA links, and show-once-per-user behavior.**
 
 🎯 **Key Features:**
-- 🎨 WP Customizer integration
-- ⏰ Advanced scheduling
-- 📍 Multiple positions
-- 📈 Built-in analytics
-- 🎯 Targeting options
+- 🎨 Editable messages and colors
+- 🔗 Custom call-to-action links
+- 👁️ Show-once-per-user behavior
+- ⚙️ Configurable display options
 
 **Tech Stack:**
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -274,7 +272,7 @@ const bishal = {
 
 ## 📈 Contribution Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bishalxrauniyar&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=C9D1D9)
+[![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bishalxrauniyar&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=C9D1D9)](https://github.com/bishalxrauniyar)
 
 <br/>
 
@@ -299,34 +297,34 @@ const bishal = {
 ```yaml
 current_activities:
   🔨 building:
-    - "WordPress Plugin Ecosystem & Architecture"
-    - "Advanced 3D Web Application Framework"
-    - "WooCommerce Optimization Suite"
+    - "MetaMint Helpdesk product and add-on ecosystem"
+    - "WordPress plugin architecture and integrations"
+    - "WooCommerce and API workflows"
   
   📚 learning:
-    - "Advanced JavaScript Patterns & Best Practices"
-    - "Database Optimization & Query Performance"
-    - "Information Security & Vulnerability Assessment"
+    - "React and Gutenberg development"
+    - "PHP OOP and maintainable architecture"
+    - "Secure API integrations and access control"
   
   🔍 exploring:
-    - "Operational Research & Algorithm Optimization"
-    - "Real-time Data Synchronization Techniques"
-    - "Machine Learning Integration in WordPress"
+    - "REST API and third-party integrations"
+    - "Email automation and webhook workflows"
+    - "Product maintenance and release validation"
   
   ☕ powered_by: "Coffee + Passion + Late Nights of Coding"
 
 recent_achievements:
-  - name: "Email to Post Automation Plugin"
-    status: "✅ Production Ready"
-    impact: "Saved 100+ hours of manual work"
+  - name: "MetaMint Helpdesk"
+    status: "✅ Product development"
+    impact: "Support ticketing, email workflows, APIs, and AI features"
   
-  - name: "Custom Car Listing Theme"
-    status: "✅ Beta Testing"
-    impact: "learning curve"
+  - name: "MetaMint Helpdesk Add-on Ecosystem"
+    status: "✅ Active development"
+    impact: "Licensing, updates, and integrations"
   
-  - name: "Booking Widget System"
-    status: "✅ Live & Active"
-    impact: "Streamlined booking process"
+  - name: "Travel Booking Elementor Widget"
+    status: "✅ Delivered"
+    impact: "Dynamic booking options with AJAX"
 ```
 
 <br/>
