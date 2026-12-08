@@ -1,4 +1,4 @@
-![Bishal Rauniyar](https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6054F0&height=180&section=header&text=Bishal%20Rauniyar&fontSize=42&fontColor=fff&fontAlignY=35)
+![Bishal Rauniyar - Full-Stack WordPress and PHP Developer](./assets/profile-header.svg)
 
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════ -->
@@ -409,11 +409,7 @@ recent_achievements:
 
 <div align="center">
 
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Bishal%20Rauniyar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20WordPress%20%26%20PHP%20Developer%20%7C%20Nepal&descAlignY=51&descSize=18"
-  alt="Bishal Rauniyar - Full-Stack WordPress and PHP Developer"
-/>
+![GitHub Contribution Snake](https://raw.githubusercontent.com/bishalxrauniyar/bishalxrauniyar/output/github-contribution-grid-snake.svg)
 
 </div>
 
@@ -425,7 +421,7 @@ recent_achievements:
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer" />
+<img width="100%" src="./assets/profile-footer.svg" alt="Decorative gradient footer" />
 
 ### 💻 _"Code is like humor — when you have to explain it, it's bad."_ 😄
 
