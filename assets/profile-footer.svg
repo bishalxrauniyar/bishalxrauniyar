@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Decorative gradient footer">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#164e63"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#4338ca"/></linearGradient></defs>
+  <rect width="1200" height="90" rx="14" fill="url(#g)"/>
+  <path d="M0 64 C220 12 390 110 620 54 S970 20 1200 60" fill="none" stroke="#cffafe" stroke-width="2" opacity=".55"/>
+</svg>
