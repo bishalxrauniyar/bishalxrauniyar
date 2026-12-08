@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">Bishal Rauniyar</title>
+  <desc id="desc">Full-Stack WordPress and PHP Developer from Nepal</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102a43"/>
+      <stop offset="52%" stop-color="#176b87"/>
+      <stop offset="100%" stop-color="#5146a5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="22" fill="url(#bg)"/>
+  <circle cx="1040" cy="40" r="170" fill="#ffffff" opacity=".06"/>
+  <circle cx="1100" cy="210" r="130" fill="#ffffff" opacity=".05"/>
+  <path d="M0 185 C230 145 360 240 610 180 S1000 135 1200 175" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".65"/>
+  <text x="600" y="98" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Bishal Rauniyar</text>
+  <text x="600" y="145" text-anchor="middle" fill="#dbeafe" font-family="Arial, Helvetica, sans-serif" font-size="25">Full-Stack WordPress &amp; PHP Developer</text>
+  <text x="600" y="181" text-anchor="middle" fill="#a5f3fc" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3">NEPAL</text>
+</svg>

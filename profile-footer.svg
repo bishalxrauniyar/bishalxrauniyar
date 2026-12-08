@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Decorative blue and violet wave">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#36bcf7"/><stop offset="1" stop-color="#6054f0"/></linearGradient></defs>
+  <path d="M0 18 C220 78 390 0 610 38 S980 80 1200 18 L1200 90 L0 90Z" fill="url(#g)" opacity=".9"/>
+  <path d="M0 32 C220 92 390 14 610 52 S980 94 1200 32" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2"/>
+</svg>
